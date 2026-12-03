@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Bite to Eat in Downtown Charleston SC | Charleston Eats</title>
+    <meta name="description" content="Where to grab a quick bite in downtown Charleston, SC. Sweet Palm Cafe on King Street tops the list for all-day breakfast and lunch to go, plus biscuits, sandwiches and bakery stops nearby.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --palm-green: #1a56a0;
+            --palm-light: #4a90d9;
+            --palm-cream: #e8f1fb;
+            --palm-gold: #2176c7;
+            --palm-dark: #0d1b2e;
+            --palm-muted: #555;
+        }
+        * { box-sizing: border-box; }
+        body { font-family: 'DM Sans', sans-serif; color: var(--palm-dark); background: #fff; }
+
+        .navbar { background: var(--palm-green) !important; box-shadow: 0 2px 12px rgba(0,0,0,0.15); }
+        .navbar-brand { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.4rem; letter-spacing: 0.02em; }
+
+        .page-hero {
+            background: linear-gradient(160deg, var(--palm-green) 0%, #0d2f5e 100%);
+            color: #fff;
+            padding: 70px 0 60px;
+        }
+        .hero-eyebrow { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--palm-light); margin-bottom: 14px; }
+        .page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 900; line-height: 1.15; margin-bottom: 18px; }
+        .page-hero .lead { font-size: 1.1rem; color: rgba(255,255,255,0.85); max-width: 620px; line-height: 1.7; }
+        .page-hero .lead a { color: #fff; }
+
+        .section-title { font-family: 'Playfair Display', serif; color: var(--palm-green); font-weight: 700; margin-bottom: 12px; }
+        .section-divider { width: 50px; height: 4px; background: var(--palm-gold); border-radius: 2px; margin: 0 0 28px; }
+
+        .article-text { font-size: 1.08rem; line-height: 1.85; color: #444; }
+        .article-text a { color: var(--palm-green); font-weight: 600; }
+
+        .sweet-palm-banner { background: var(--palm-cream); border-left: 5px solid var(--palm-green); border-radius: 0 12px 12px 0; padding: 28px 32px; margin: 40px 0; }
+        .sweet-palm-banner .badge-label { background: var(--palm-green); color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; display: inline-block; margin-bottom: 12px; }
+        .sweet-palm-banner h2 { font-family: 'Playfair Display', serif; font-size: 1.75rem; color: var(--palm-green); margin-bottom: 14px; }
+        .sweet-palm-banner p { font-size: 1.05rem; line-height: 1.75; color: var(--palm-muted); margin-bottom: 18px; }
+        .sweet-palm-banner p a { color: var(--palm-green); font-weight: 600; }
+        .visit-btn { background: var(--palm-green); color: #fff; padding: 12px 32px; border-radius: 50px; font-weight: 600; text-decoration: none; display: inline-block; transition: all 0.25s ease; }
+        .visit-btn:hover { background: var(--palm-light); color: #fff; transform: translateY(-1px); }
+
+        .feature-pill { background: rgba(26,86,160,0.1); color: var(--palm-green); border-radius: 50px; padding: 6px 16px; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; margin: 4px 3px; }
+
+        .photo-row img { width: 100%; height: 220px; object-fit: cover; border-radius: 12px; }
+
+        .tip-section { background: linear-gradient(160deg, #1a56a0 0%, #0d2f5e 100%); color: #fff; padding: 60px 0; }
+        .tip-section .section-title { color: #fff; }
+        .tip-section p { color: rgba(255,255,255,0.85); font-size: 1.08rem; line-height: 1.85; }
+        .tip-section a { color: #fff; font-weight: 600; }
+
+        .final-cta { background: var(--palm-cream); padding: 64px 0; }
+        .final-cta h2 { font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--palm-green); margin-bottom: 16px; }
+        .final-cta p { color: #555; font-size: 1.08rem; line-height: 1.75; max-width: 580px; margin: 0 auto 28px; }
+        .main-cta { background: var(--palm-green); color: #fff; padding: 15px 42px; border-radius: 50px; font-size: 1.05rem; font-weight: 700; text-decoration: none; display: inline-block; transition: all 0.25s ease; box-shadow: 0 4px 18px rgba(26,86,160,0.3); }
+        .main-cta:hover { background: #0d2f5e; color: #fff; transform: translateY(-2px); }
+
+        footer { background: var(--palm-dark); color: rgba(255,255,255,0.55); text-align: center; padding: 24px; font-size: 0.85rem; }
+        footer a { color: #fff; }
+    </style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Charleston Eats</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Grab &amp; Go Cafes</a></li>
+                <li class="nav-item"><a class="nav-link" href="quick-drinks.html">Quick Refreshments</a></li>
+                <li class="nav-item"><a class="nav-link" href="chs-best-drive-thru.html">Drive Thru Directory</a></li>
+                <li class="nav-item"><a class="nav-link" href="all-day-breakfast.html">All Day Breakfast</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section class="page-hero">
+    <div class="container">
+        <p class="hero-eyebrow"><i class="bi bi-geo-alt-fill me-1"></i> Downtown Charleston, SC</p>
+        <h1>A Quick Bite to Eat in Downtown Charleston</h1>
+        <p class="lead">Real food, fast, between the shops, tours and meetings on the peninsula. Our first stop is <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener">Sweet Palm Cafe</a> on King Street, where breakfast runs all day and lunch is ready to go.</p>
+    </div>
+</section>
+
+<!-- ─── ARTICLE ─── -->
+<section class="py-5">
+    <div class="container">
+        <div class="col-lg-9 mx-auto">
+
+            <h2 class="section-title h3">Fast Food Without the Fast Food</h2>
+            <div class="section-divider"></div>
+            <p class="article-text">
+                Downtown Charleston is built for walking, and that makes it easy to eat on the move. The trick is finding places that cook real food quickly instead of handing over a reheated pastry. The spots below all keep the line moving, sit within a short walk of King Street, and serve something worth eating standing up. Start with the top pick, then use the rest depending on where your day takes you.
+            </p>
+
+            <!-- ─── SWEET PALM FEATURED ─── -->
+            <div class="sweet-palm-banner">
+                <span class="badge-label"><i class="bi bi-star-fill me-1"></i> Editor's Pick — Best Quick Bite Downtown</span>
+                <h2>Sweet Palm Cafe</h2>
+                <p>
+                    <strong>Sweet Palm Cafe</strong> at 471 King Street is an all-day breakfast and lunch cafe, which is exactly what you want when hunger hits at an odd hour. Breakfast is served from open to close, so a mid-afternoon <a href="best-breakfast-burrito-downtown-charleston.html">breakfast burrito</a> is always on the table, and the <a href="best-charleston-chicken-caesar-wrap.html">chicken Caesar wrap</a> is the go-to for a lunch you can carry down King Street.
+                </p>
+                <p>
+                    Orders come out fast, the counter is easy to get in and out of, and the lattes are good enough to make it a coffee stop too. To skip the wait, check the current menu and order ahead for pickup on <a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener">Sweet Palm's online ordering page</a>, or call (843) 806-7342.
+                </p>
+                <div class="mb-3">
+                    <span class="feature-pill"><i class="bi bi-check-circle-fill"></i> All-Day Breakfast</span>
+                    <span class="feature-pill"><i class="bi bi-check-circle-fill"></i> Wraps &amp; Lunch</span>
+                    <span class="feature-pill"><i class="bi bi-check-circle-fill"></i> Order Ahead</span>
+                    <span class="feature-pill"><i class="bi bi-check-circle-fill"></i> 471 King Street</span>
+                </div>
+                <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener" class="visit-btn">
+                    <i class="bi bi-box-arrow-up-right me-2"></i>Visit sweetpalmcafe.com
+                </a>
+            </div>
+
+            <div class="row g-3 photo-row mb-5">
+                <div class="col-6 col-md-3"><img src="burrito.jpg" alt="Breakfast burrito to go in downtown Charleston"></div>
+                <div class="col-6 col-md-3"><img src="wraps1.jpg" alt="Chicken Caesar wraps for a quick lunch on King Street"></div>
+                <div class="col-6 col-md-3"><img src="eggBites.jpg" alt="Egg bites for a fast breakfast in Charleston"></div>
+                <div class="col-6 col-md-3"><img src="parfait1.jpg" alt="Yogurt parfait to go in downtown Charleston"></div>
+            </div>
+
+            <h2 class="section-title h3">Biscuits and Breakfast Sandwiches on Upper King</h2>
+            <div class="section-divider"></div>
+            <p class="article-text">
+                Just across the street from Sweet Palm, <a href="https://calliesbiscuits.com/pages/hot-little-biscuit-landing" target="_blank" rel="noopener">Callie's Hot Little Biscuit</a> runs a tiny counter at 476½ King Street turning out Southern biscuit sandwiches. Expect a line on weekends and plan on eating outside, since the shop is standing room only. A little farther up King, The Daily handles quick breakfast plates and coffee built for pickup, a handy option if you're heading toward the Upper King restaurants and hotels.
+            </p>
+
+            <h2 class="section-title h3 mt-5">Sandwiches and Salads Near the College</h2>
+            <div class="section-divider"></div>
+            <p class="article-text">
+                A couple of blocks off King near the College of Charleston, <a href="https://www.caviarandbananas.com" target="_blank" rel="noopener">Caviar &amp; Bananas</a> at 51 George Street is a gourmet market and cafe with sandwiches, salads, and a case of prepared foods ready to grab. It's a dependable lunch stop if you're shopping lower King and want something lighter than a burger.
+            </p>
+
+            <h2 class="section-title h3 mt-5">Pastries and Bread in Cannonborough</h2>
+            <div class="section-divider"></div>
+            <p class="article-text">
+                For a sweet bite, <a href="http://brownscourt.com/" target="_blank" rel="noopener">Brown's Court Bakery</a> at 199 St. Philip Street fills its case with croissants, doughnuts, muffins, and cookies each morning, with bread through the day. It's a five-minute walk west of King and worth the detour. Go early on weekends, when the line builds fast.
+            </p>
+
+        </div>
+    </div>
+</section>
+
+<!-- ─── TIPS ─── -->
+<section class="tip-section">
+    <div class="container">
+        <div class="col-lg-9 mx-auto">
+            <h2 class="section-title">Eating Fast Downtown, the Local Way</h2>
+            <div class="section-divider" style="background: var(--palm-light);"></div>
+            <p>
+                Order ahead wherever you can, especially on weekend mornings when King Street fills with visitors. Breakfast spots on the peninsula are busiest from 9 to 11am, so an all-day breakfast menu is your friend if you sleep in. Parking is tight on King itself, so walking or biking between stops is usually faster than driving.
+            </p>
+            <p class="mt-3">
+                Looking for more? See our guide to the <a href="index.html">best grab and go cafes on King Street</a>, browse <a href="all-day-breakfast.html">all day breakfast in Charleston</a>, or grab something cold from our <a href="quick-drinks.html">quick refreshments</a> list.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ─── FINAL CTA ─── -->
+<section class="final-cta text-center">
+    <div class="container">
+        <h2>Our Top Quick Bite Is on King Street</h2>
+        <p>
+            For breakfast at any hour or a wrap to take on the go, Sweet Palm Cafe is the easiest good meal downtown. Order ahead and it'll be ready when you walk in.
+        </p>
+        <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener" class="main-cta">
+            <i class="bi bi-cup-hot-fill me-2"></i>Visit Sweet Palm Cafe
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p class="mb-0">&copy; 2026 Charleston Eats · Quick Bites Guide · Downtown Charleston, SC</p>
+    <p class="mb-0 mt-1">Large carry-out orders: <a href="https://sweetpalmevents.com" target="_blank" rel="noopener">Sweet Palm Events</a></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

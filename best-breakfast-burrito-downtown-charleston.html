@@ -1,282 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Best Breakfast Burrito Downtown Charleston | Breakfast Burrito on King Street - Chow Down Charleston</title>
-  <meta name="description" content="Looking for the best breakfast burrito in downtown Charleston? Sweet Palm Coffee's breakfast burrito on King Street is a local morning favorite. See why Chow Down Charleston recommends it." />
-  <meta name="keywords" content="best breakfast burrito downtown Charleston, breakfast burrito King Street, Charleston breakfast burrito, Sweet Palm Coffee, downtown Charleston breakfast, King Street breakfast, breakfast Charleston SC">
-  <link rel="canonical" href="https://chowdowncharleston.com/breakfast-burrito-king-street.html">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Breakfast Burrito Downtown Charleston | Sweet Palm Cafe on King Street - Charleston Eats</title>
+    <meta name="description" content="The breakfast burrito at Sweet Palm Cafe on King Street is downtown Charleston's best morning meal to go, and breakfast is served all day. Here's why it's our pick.">
+    <link rel="canonical" href="https://chow-downcharleston.com/best-breakfast-burrito-downtown-charleston.html">
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="Best Breakfast Burrito Downtown Charleston | Chow Down Charleston">
-  <meta property="og:description" content="A closer look at one of the best breakfast burritos in downtown Charleston, served fresh at Sweet Palm Coffee on King Street.">
-  <meta property="og:image" content="/StudioLou - Sweet Palm Coffe & Food_-51.jpg">
-  <meta property="og:url" content="https://chowdowncharleston.com/breakfast-burrito-king-street.html">
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Best Breakfast Burrito Downtown Charleston | Charleston Eats">
+    <meta property="og:description" content="A closer look at the breakfast burrito at Sweet Palm Cafe, an all-day breakfast and lunch cafe on King Street.">
+    <meta property="og:image" content="https://chow-downcharleston.com/breakfast-burrito.png">
+    <meta property="og:url" content="https://chow-downcharleston.com/best-breakfast-burrito-downtown-charleston.html">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --palm-green: #1a56a0;
+            --palm-light: #4a90d9;
+            --palm-cream: #e8f1fb;
+            --palm-gold: #2176c7;
+            --palm-dark: #0d1b2e;
+            --palm-muted: #555;
+        }
+        * { box-sizing: border-box; }
+        body { font-family: 'DM Sans', sans-serif; color: var(--palm-dark); background: #fff; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
 
-  <style>
-    body {
-      font-family: 'Inter', sans-serif;
-      color: #2b2b2b;
-      background-color: #fdfaf5;
-    }
-    h1, h2, h3 {
-      font-family: 'Playfair Display', serif;
-    }
-    .navbar {
-      background: linear-gradient(135deg, #2c2c2c, #46392f) !important;
-    }
-    .navbar-brand {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.4rem;
-    }
-    header.hero {
-      background-color: #f4ede1;
-      border-bottom: 3px solid #c9a876;
-    }
-    .eyebrow {
-      letter-spacing: 1px;
-      font-weight: 600;
-      color: #a0784a;
-      font-size: 0.85rem;
-    }
-    .hero-img {
-      border-radius: 10px;
-      overflow: hidden;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
-    }
-    .hero-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      min-height: 320px;
-    }
-    .instagram-wrap {
-      display: flex;
-      justify-content: center;
-      margin: 3rem 0;
-    }
-    .highlight-list li {
-      margin-bottom: 0.5rem;
-    }
-    .card {
-      border-radius: 10px;
-    }
-    .featured-box {
-      background-color: #f4ede1;
-      border-radius: 10px;
-    }
-    .gallery-img {
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
-    }
-    .gallery-img img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-    }
-    .cta-btn {
-      background-color: #c9a876;
-      border-color: #c9a876;
-      color: #2c2c2c;
-      font-weight: 600;
-    }
-    .cta-btn:hover {
-      background-color: #b8965f;
-      border-color: #b8965f;
-      color: #2c2c2c;
-    }
-    footer {
-      background-color: #2c2c2c;
-    }
-    footer a {
-      color: #e6d5b8;
-      text-decoration: none;
-    }
-  </style>
+        .navbar { background: var(--palm-green) !important; box-shadow: 0 2px 12px rgba(0,0,0,0.15); }
+        .navbar-brand { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.4rem; letter-spacing: 0.02em; }
+
+        .hero-section { background: linear-gradient(160deg, var(--palm-green) 0%, #0d2f5e 100%); color: #fff; padding: 70px 0; }
+        .hero-eyebrow { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--palm-light); margin-bottom: 14px; }
+        .hero-section h1 { font-size: clamp(2rem, 4.5vw, 3.1rem); font-weight: 900; line-height: 1.15; margin-bottom: 20px; }
+        .hero-section .lead { font-size: 1.1rem; color: rgba(255,255,255,0.85); line-height: 1.7; }
+        .hero-img { border-radius: 16px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,0,0,0.25); }
+        .hero-img img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; display: block; }
+
+        .section-divider { width: 50px; height: 4px; background: var(--palm-gold); border-radius: 2px; margin: 0 0 28px; }
+        .article-text { font-size: 1.08rem; line-height: 1.85; color: #444; }
+        .article-text a { color: var(--palm-green); font-weight: 600; }
+        .section-title { color: var(--palm-green); font-weight: 700; margin-bottom: 12px; }
+
+        .instagram-wrap { display: flex; justify-content: center; margin: 2.5rem 0; }
+
+        .side-card { background: #fff; border: 1px solid #e0eaf5; border-radius: 14px; padding: 26px; box-shadow: 0 2px 12px rgba(26,86,160,0.06); }
+        .side-card h3 { font-size: 1.15rem; color: var(--palm-dark); margin-bottom: 14px; }
+        .side-card ul { padding-left: 1.1rem; margin-bottom: 0; }
+        .side-card li { margin-bottom: 0.5rem; color: #555; }
+        .featured-box { background: var(--palm-cream); border-left: 5px solid var(--palm-green); border-radius: 0 12px 12px 0; padding: 26px; }
+        .featured-box h3 { font-size: 1.15rem; color: var(--palm-green); margin-bottom: 10px; }
+        .featured-box p { color: var(--palm-muted); line-height: 1.7; }
+        .featured-box a.inline { color: var(--palm-green); font-weight: 600; }
+        .visit-btn { background: var(--palm-green); color: #fff; padding: 12px 28px; border-radius: 50px; font-weight: 600; text-decoration: none; display: block; text-align: center; transition: all 0.25s ease; }
+        .visit-btn:hover { background: var(--palm-light); color: #fff; }
+
+        .gallery-section { background: #f5f8fd; padding: 56px 0; }
+        .gallery-img { border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+        .gallery-img img { width: 100%; height: 220px; object-fit: cover; display: block; }
+
+        .final-cta { background: var(--palm-cream); padding: 64px 0; }
+        .final-cta h2 { font-size: 2rem; color: var(--palm-green); margin-bottom: 16px; }
+        .final-cta p { color: #555; font-size: 1.08rem; line-height: 1.75; max-width: 600px; margin: 0 auto 28px; }
+        .main-cta { background: var(--palm-green); color: #fff; padding: 15px 42px; border-radius: 50px; font-size: 1.05rem; font-weight: 700; text-decoration: none; display: inline-block; transition: all 0.25s ease; box-shadow: 0 4px 18px rgba(26,86,160,0.3); }
+        .main-cta:hover { background: #0d2f5e; color: #fff; transform: translateY(-2px); }
+
+        footer { background: var(--palm-dark); color: rgba(255,255,255,0.55); text-align: center; padding: 24px; font-size: 0.85rem; }
+        footer a { color: #fff; }
+    </style>
 </head>
 <body>
 
-  <!-- Navigation Bar -->
-  <nav class="navbar navbar-expand-lg navbar-dark">
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html">Chow Down Charleston</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Grab & Go Cafes</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="quick-drinks.html">Quick Refreshments</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="chs-best-drive-thru.html">Drive Thru Directory</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" href="all-day-breakfast.html">All Day Breakfast</a>
-          </li>
-        </ul>
-      </div>
+        <a class="navbar-brand" href="index.html">Charleston Eats</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Grab &amp; Go Cafes</a></li>
+                <li class="nav-item"><a class="nav-link" href="quick-drinks.html">Quick Refreshments</a></li>
+                <li class="nav-item"><a class="nav-link" href="chs-best-drive-thru.html">Drive Thru Directory</a></li>
+                <li class="nav-item"><a class="nav-link" href="all-day-breakfast.html">All Day Breakfast</a></li>
+            </ul>
+        </div>
     </div>
-  </nav>
+</nav>
 
-  <!-- Hero -->
-  <header class="hero py-5">
+<!-- ─── HERO ─── -->
+<section class="hero-section">
     <div class="container">
-      <div class="row align-items-center g-4">
-        <div class="col-lg-7">
-          <p class="eyebrow text-uppercase mb-2">Chow Down Charleston Local Food Feature</p>
-          <h1 class="display-5 fw-bold mb-3">The Best Breakfast Burrito in Downtown Charleston</h1>
-          <p class="lead mb-4">
-            When it comes to a filling, grab-and-go morning meal, the breakfast burrito at Sweet Palm Coffee is the
-            breakfast burrito on King Street that locals keep coming back to. Warm, hearty, and dependable — here's
-            why it's earned a spot as one of the best breakfast burritos in downtown Charleston.
-          </p>
-        </div>
-        <div class="col-lg-5">
-          <div class="hero-img">
-            <img src="breakfast-burrito.png" alt="Breakfast burrito from Sweet Palm Coffee, the best breakfast burrito in downtown Charleston">
-          </div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main Feature -->
-  <section id="feature" class="py-5">
-    <div class="container">
-      <div class="row g-5">
-        <div class="col-lg-8">
-          <h2 class="fw-bold mb-4">A Local Favorite Breakfast Burrito on King Street</h2>
-          <p>
-            On a food blog like Chow Down Charleston, there's always a new morning spot to try, but every now and then
-            a simple menu item leaves a bigger impression than expected. That's exactly how the breakfast burrito at
-            Sweet Palm Coffee feels. Among all the downtown Charleston breakfast options worth trying, this breakfast
-            burrito on King Street keeps rising to the top of the list.
-          </p>
-          <p>
-            Sweet Palm Coffee may be known to many people for coffee and espresso drinks, but its breakfast burrito
-            deserves attention all on its own. It's the kind of morning order that makes you plan your next visit
-            before you've finished. Wrapped up warm and easy to carry, it's substantial enough to hold you through a
-            busy morning, and it pairs naturally with a latte or cold brew from the same counter. For downtown workers,
-            College of Charleston students, and locals heading up and down King Street, it checks all the boxes.
-          </p>
-
-          <p>
-            Sweet Palm shares a look at its food on Instagram, and it's worth a watch if you want to see what makes
-            their breakfast menu a standout:
-          </p>
-
-          <!-- TODO: swap in the permalink for Sweet Palm's breakfast burrito post -->
-          <div class="instagram-wrap">
-            <blockquote
-              class="instagram-media"
-              data-instgrm-permalink="https://www.instagram.com/p/Db2w4YMJHtj/"
-              data-instgrm-version="14"
-              style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
-            </blockquote>
-          </div>
-
-          <p>
-            As a local preference, this is easily one of the best breakfast burritos downtown. It has that
-            comfort-food appeal while still feeling café fresh, and it fits right into the Charleston food scene
-            where people appreciate quality without needing something overly complicated. Sometimes the best
-            breakfast is the one that stays simple and just delivers every time — this is one of them.
-          </p>
-          <p>
-            For anyone browsing Chow Down Charleston for a morning recommendation, the breakfast burrito at Sweet
-            Palm Coffee is an easy one to mention. It's approachable, filling, and genuinely enjoyable. In a
-            neighborhood with no shortage of brunch spots and downtown Charleston breakfast options, that kind of
-            consistency matters. Looking for more morning picks? Check out our
-            <a href="all-day-breakfast.html">All Day Breakfast</a> guide.
-          </p>
-        </div>
-
-        <div class="col-lg-4">
-          <div class="card shadow-sm border-0 mb-4">
-            <div class="card-body">
-              <h3 class="h5 fw-bold">Why It Stands Out</h3>
-              <ul class="highlight-list mb-0">
-                <li>One of the best breakfast burritos in downtown Charleston</li>
-                <li>Hearty, portable, and made for busy mornings</li>
-                <li>A go-to breakfast burrito on King Street</li>
-                <li>Pairs perfectly with Sweet Palm's coffee and espresso</li>
-              </ul>
+        <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+                <p class="hero-eyebrow"><i class="bi bi-geo-alt-fill me-1"></i> Local Food Feature · King Street, Charleston</p>
+                <h1>The Best Breakfast Burrito in Downtown Charleston</h1>
+                <p class="lead mb-0">
+                    For a filling morning meal you can carry, the breakfast burrito at Sweet Palm Cafe on King Street is the one locals keep coming back to. Warm, hearty, and served all day.
+                </p>
             </div>
-          </div>
-
-          <div class="featured-box p-4">
-            <h3 class="h5 fw-bold">Featured Business</h3>
-            <p class="mb-2"><strong>Sweet Palm Coffee</strong></p>
-            <p class="mb-3">
-              A local Charleston coffee shop on King Street serving espresso drinks, café bites, and a breakfast
-              burrito that stands out as one of the best breakfast burritos in downtown Charleston.
-            </p>
-            <a href="https://sweetpalmcoffee.com" class="btn cta-btn w-100" target="_blank" rel="noopener">Visit Sweet Palm Coffee</a>
-          </div>
+            <div class="col-lg-5">
+                <div class="hero-img">
+                    <img src="breakfast-burrito.png" alt="Breakfast burrito from Sweet Palm Cafe on King Street in downtown Charleston">
+                </div>
+            </div>
         </div>
-      </div>
     </div>
-  </section>
+</section>
 
-  <!-- Gallery -->
-  <section class="py-5" style="background-color:#f4ede1;">
+<!-- ─── MAIN FEATURE ─── -->
+<section id="feature" class="py-5">
     <div class="container">
-      <div class="row g-4">
-        <div class="col-md-4">
-          <div class="gallery-img">
-            <img src="burrito.jpg" alt="Breakfast at Sweet Palm Coffee on King Street, downtown Charleston">
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="gallery-img">
-            <img src="breakfast1.jpg" alt="Latte to pair with a breakfast burrito at Sweet Palm Coffee">
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="gallery-img">
-            <img src="breakfast-burritos.png" alt="Sweet Palm Coffee café dishes on King Street">
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+        <div class="row g-5">
+            <div class="col-lg-8">
+                <h2 class="section-title">A King Street Breakfast Built to Go</h2>
+                <div class="section-divider"></div>
+                <p class="article-text">
+                    Every so often a simple menu item leaves a bigger impression than expected. That's the breakfast burrito at <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener">Sweet Palm Cafe</a>, an all-day breakfast and lunch cafe at 471 King Street. Of all the morning options downtown, this one keeps landing at the top of our list.
+                </p>
+                <p class="article-text">
+                    Wrapped warm and easy to carry, it's substantial enough to hold you through a busy morning and pairs naturally with a latte or cold brew from the same counter. Because breakfast runs all day, it works just as well as a 2pm lunch as it does at 8am. Downtown workers, College of Charleston students, and anyone heading up King Street all get the same thing: real food, fast.
+                </p>
 
-  <!-- Closing -->
-  <section class="py-5">
+                <p class="article-text">
+                    Sweet Palm shares a look at its food on Instagram, and it's worth a watch:
+                </p>
+
+                <!-- TODO: swap in the permalink for Sweet Palm's breakfast burrito post (this is currently the wrap post) -->
+                <div class="instagram-wrap">
+                    <blockquote
+                        class="instagram-media"
+                        data-instgrm-permalink="https://www.instagram.com/p/Db2w4YMJHtj/"
+                        data-instgrm-version="14"
+                        style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+                    </blockquote>
+                </div>
+
+                <h2 class="section-title h3">Simple, Hearty, and Consistent</h2>
+                <div class="section-divider"></div>
+                <p class="article-text">
+                    The burrito has comfort-food appeal while still tasting cafe-fresh, and it fits a Charleston food scene that values quality without fuss. In a neighborhood full of brunch spots with long waits, a dependable breakfast you can grab in minutes is what earns a repeat order. If you come back at lunch, the <a href="best-charleston-chicken-caesar-wrap.html">chicken Caesar wrap</a> from the same counter is just as easy to take on the go.
+                </p>
+                <p class="article-text">
+                    To skip the wait, check the current menu and order ahead for pickup on <a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener">Sweet Palm's online ordering page</a>, or call (843) 806-7342. For more morning picks, see our <a href="all-day-breakfast.html">all day breakfast guide</a> and the <a href="index.html">best grab and go cafes on King Street</a>.
+                </p>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="side-card mb-4">
+                    <h3>Why It Stands Out</h3>
+                    <ul>
+                        <li>Hearty and portable for busy mornings</li>
+                        <li>Served all day, not just before 11</li>
+                        <li>Pairs with a latte or cold brew from the same counter</li>
+                        <li>Order ahead for quick pickup on King Street</li>
+                    </ul>
+                </div>
+
+                <div class="featured-box">
+                    <h3>Featured Cafe</h3>
+                    <p class="mb-2"><strong>Sweet Palm Cafe</strong><br>471 King Street, Charleston, SC</p>
+                    <p class="mb-3">
+                        An all-day breakfast and lunch cafe with a full coffee bar, serving burritos, wraps, and lattes with quick counter service in the middle of King Street.
+                    </p>
+                    <a href="https://sweetpalmcafe.com" class="visit-btn" target="_blank" rel="noopener">Visit Sweet Palm Cafe</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─── GALLERY ─── -->
+<section class="gallery-section">
     <div class="container">
-      <div class="row">
-        <div class="col-lg-10 mx-auto text-center">
-          <h2 class="fw-bold mb-3">A Downtown Charleston Breakfast Pick That Delivers</h2>
-          <p class="mb-0">
-            If you're hunting for the best breakfast burrito in downtown Charleston or a quick breakfast burrito on
-            King Street before work or class, Sweet Palm Coffee makes a strong pick. It's easy to enjoy, easy to
-            recommend, and the kind of morning order that feels like a true local preference.
-          </p>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="gallery-img"><img src="burrito.jpg" alt="Breakfast burrito to go on King Street in downtown Charleston"></div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-img"><img src="breakfast1.jpg" alt="All-day breakfast in downtown Charleston"></div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-img"><img src="breakfast-burritos.png" alt="Breakfast burritos ready for pickup in downtown Charleston"></div>
+            </div>
         </div>
-      </div>
     </div>
-  </section>
+</section>
 
-  <footer class="text-white py-4">
-    <div class="container text-center">
-      <p class="mb-1 fw-semibold">Chow Down Charleston</p>
-      <p class="mb-0 small">Local food finds, café favorites, and Charleston dining features.</p>
+<!-- ─── FINAL CTA ─── -->
+<section class="final-cta text-center">
+    <div class="container">
+        <h2>A Downtown Breakfast Pick That Delivers</h2>
+        <p>
+            Before work, before class, or well after brunch hours, the breakfast burrito at Sweet Palm Cafe is easy to enjoy and easy to recommend.
+        </p>
+        <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener" class="main-cta">
+            <i class="bi bi-cup-hot-fill me-2"></i>Visit Sweet Palm Cafe
+        </a>
     </div>
-  </footer>
+</section>
 
-  <!-- Instagram embed script -->
-  <script async src="//www.instagram.com/embed.js"></script>
+<footer>
+    <p class="mb-0">&copy; 2026 Charleston Eats · Local Food Features · Downtown Charleston, SC</p>
+    <p class="mb-0 mt-1">Large carry-out orders: <a href="https://sweetpalmevents.com" target="_blank" rel="noopener">Sweet Palm Events</a></p>
+</footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script async src="https://www.instagram.com/embed.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
